@@ -1,6 +1,6 @@
 {
   "name": "@askkim/pedigree-cage-cards",
-  "version": "0.1.0-alpha.3",
+  "version": "0.1.0-alpha.4",
   "private": false,
   "description": "4x2 thermal cage, hutch, and pen cards, thermal label presets, print card translations, and 8-up batch print sheets for The Free Pedigree Project.",
   "license": "AGPL-3.0-or-later",

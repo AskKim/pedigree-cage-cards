@@ -20,7 +20,7 @@ export interface PluginPackageManifest {
 
 export const PLUGIN_MANIFEST: PluginPackageManifest = Object.freeze({
   packageName: '@askkim/pedigree-cage-cards',
-  version: '0.1.0-alpha.3',
+  version: '0.1.0-alpha.4',
   moduleId: 'cage-cards',
   kind: 'panel',
   title: 'Pedigree Cage, Hutch & Pen Cards Plugin',
@@ -29,8 +29,9 @@ export const PLUGIN_MANIFEST: PluginPackageManifest = Object.freeze({
     '@app/ModuleHider',
     '@engine/render/htmlDocument',
   ]),
-  sourceFileCount: 13,
+  sourceFileCount: 14,
   sourceFiles: Object.freeze([
+    'src/domain/batchPrint/batchPrintMarkup.ts',
     'src/components/herd/HerdBatchPrintPreview.tsx',
     'src/components/herd/ThermalLabelPresetChips.tsx',
     'src/components/print-preview/BatchPrintPanel.tsx',
