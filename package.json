@@ -1,6 +1,6 @@
 {
   "name": "@askkim/pedigree-cage-cards",
-  "version": "0.1.0-alpha.1",
+  "version": "0.1.0-alpha.2",
   "private": false,
   "description": "4x2 thermal cage, hutch, and pen cards, thermal label presets, print card translations, and 8-up batch print sheets for The Free Pedigree Project.",
   "license": "AGPL-3.0-or-later",
@@ -25,7 +25,15 @@
       "types": "./dist/pluginManifest.d.ts",
       "import": "./dist/pluginManifest.js"
     },
-    "./source/*": "./src/plugin/*"
+    "./source/*": "./src/plugin/*",
+    "./batchPrintLayouts": {
+      "types": "./src/plugin/src/domain/batchPrint/layouts.ts",
+      "import": "./src/plugin/src/domain/batchPrint/layouts.ts"
+    },
+    "./thermalLabelPresetTypes": {
+      "types": "./src/plugin/src/domain/syncAndExports/thermalLabelPresetTypes.ts",
+      "import": "./src/plugin/src/domain/syncAndExports/thermalLabelPresetTypes.ts"
+    }
   },
   "files": [
     "dist",
