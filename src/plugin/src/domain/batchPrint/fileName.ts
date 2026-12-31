@@ -6,8 +6,8 @@
  * PART 2 — FOR AI / DEVELOPERS: File-name builder for batch print.
  */
 
-import { todayDateIso } from '../models';
-import { slugifySegment } from '../inputSanitization';
+import { todayDateIso } from '@askkim/pedigree-host/domain/models';
+import { slugifySegment } from '@askkim/pedigree-host/domain/inputSanitization';
 
 import { BatchPrintLayout } from './layouts';
 

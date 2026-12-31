@@ -11,7 +11,7 @@ import {
   getBatchPrintLayoutSpec,
   type BatchPrintOptions,
 } from '../../domain/batchPrint';
-import { ModuleOwned } from '../ModuleOwned';
+import { ModuleOwned } from '@askkim/pedigree-host/components/ModuleOwned';
 
 const SHARED_CLASS_1 = 'inline-flex items-center gap-1.5 cursor-pointer select-none whitespace-nowrap';
 const SHARED_CLASS_2 = 'rounded border-[var(--workspace-border)] accent-[var(--workspace-sage)]';

@@ -6,7 +6,7 @@
  * PART 2 — FOR AI / DEVELOPERS: Pure config + storage helpers (zero DOM/React imports) layered on top of `ThermalCageCardOptions`.
  */
 
-import { defaultStorage } from '../models';
+import { defaultStorage } from '@askkim/pedigree-host/domain/models';
 import type { ThermalCageCardOptions } from './thermalCageCard';
 import type { ThermalLabelPresetId } from './thermalLabelPresetTypes';
 

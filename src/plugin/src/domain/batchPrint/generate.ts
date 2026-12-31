@@ -6,10 +6,10 @@
  * PART 2 — FOR AI / DEVELOPERS: Batch-print HTML entry point; delegates each layout to `documents.ts`.
  */
 
-import { Animal, WorkspaceSettings, isSameSpecies, resolveSpeciesProfile, resolveSpeciesWeightUnit, SpeciesProfile } from '../models';
-import { buildSpeciesHerdMap } from '../pedigreeCalculator';
+import { Animal, WorkspaceSettings, isSameSpecies, resolveSpeciesProfile, resolveSpeciesWeightUnit, SpeciesProfile } from '@askkim/pedigree-host/domain/models';
+import { buildSpeciesHerdMap } from '@askkim/pedigree-host/domain/pedigreeCalculator';
 import { renderHtmlDocument, defaultHtmlMetaTags } from '@engine/render/htmlDocument';
-import { escapeSafeHtml as escapeHtml } from '../inputSanitization';
+import { escapeSafeHtml as escapeHtml } from '@askkim/pedigree-host/domain/inputSanitization';
 
 import { BatchPrintLayout } from './layouts';
 import { BatchPrintOptions, buildDefaultBatchPrintOptions } from './options';

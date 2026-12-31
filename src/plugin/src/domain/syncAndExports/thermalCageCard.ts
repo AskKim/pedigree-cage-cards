@@ -31,12 +31,12 @@ import {
   resolveSpeciesProfile,
   resolveSpeciesWeightUnit,
   countOpenTasks,
-} from '../models';
-import { formatGenotypeArray } from '../geneticsEngine';
-import { formatCompactCarrierDisclosure } from '../carrierGenetics';
-import { buildSpeciesHerdMap, createSpeciesCoiEvaluator } from '../pedigreeCalculator';
+} from '@askkim/pedigree-host/domain/models';
+import { formatGenotypeArray } from '@askkim/pedigree-host/domain/geneticsEngine';
+import { formatCompactCarrierDisclosure } from '@askkim/pedigree-host/domain/carrierGenetics';
+import { buildSpeciesHerdMap, createSpeciesCoiEvaluator } from '@askkim/pedigree-host/domain/pedigreeCalculator';
 import { buildAnimalProfileDeepLink, renderQrSvg } from '../qrCode';
-import { escapeSafeHtml as escapeHtml } from '../inputSanitization';
+import { escapeSafeHtml as escapeHtml } from '@askkim/pedigree-host/domain/inputSanitization';
 import { defaultHtmlMetaTags, renderHtmlDocument } from '@engine/render/htmlDocument';
 import type { ThermalLabelPresetId } from './thermalLabelPresetTypes';
 

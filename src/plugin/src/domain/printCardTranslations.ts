@@ -8,7 +8,7 @@
  * generated card markup (`src/domain/printCardTranslations.ts`). Zero DOM or network calls.
  */
 
-import { escapeSafeHtml } from './inputSanitization';
+import { escapeSafeHtml } from '@askkim/pedigree-host/domain/inputSanitization';
 
 export type PrintCardLanguage = 'en' | 'es' | 'fr' | 'de';
 

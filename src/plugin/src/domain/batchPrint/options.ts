@@ -6,7 +6,7 @@
  * PART 2 — FOR AI / DEVELOPERS: Option types, defaults, page count and selection helpers for `batchPrint/`.
  */
 
-import { Animal, WorkspaceSettings, isSameSpecies } from '../models';
+import { Animal, WorkspaceSettings, isSameSpecies } from '@askkim/pedigree-host/domain/models';
 
 import { BatchPrintLayout } from './layouts';
 

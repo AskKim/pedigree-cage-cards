@@ -6,16 +6,16 @@
  * PART 2 — FOR AI / DEVELOPERS: HTML document builders for the batch print layouts; called by `generate.ts`.
  */
 
-import { buildPedigreeSubjectGenetics, formatCompactCarrierDisclosure } from '../carrierGenetics';
-import { renderPedigreeAncestorCell } from '../pedigreeAncestorCell';
-import { formatGenotypeArray } from '../geneticsEngine';
-import { formatGrandChampionNumber } from '../grandChampionLabel';
+import { buildPedigreeSubjectGenetics, formatCompactCarrierDisclosure } from '@askkim/pedigree-host/domain/carrierGenetics';
+import { renderPedigreeAncestorCell } from '@askkim/pedigree-host/domain/pedigreeAncestorCell';
+import { formatGenotypeArray } from '@askkim/pedigree-host/domain/geneticsEngine';
+import { formatGrandChampionNumber } from '@askkim/pedigree-host/domain/grandChampionLabel';
 import { formatLegCount } from '../showResults';
 import {
   escapeSafeHtml as escapeHtml,
   sanitizeSafeRasterImageDataUrl,
   slugifySegment,
-} from '../inputSanitization';
+} from '@askkim/pedigree-host/domain/inputSanitization';
 import {
   Animal,
   WorkspaceSettings,
@@ -31,13 +31,13 @@ import {
   SpeciesProfile,
   todayDateIso,
   WeightUnit,
-} from '../models';
+} from '@askkim/pedigree-host/domain/models';
 import {
   buildPedigreeSlots,
   buildSpeciesHerdMap,
   createSpeciesCoiEvaluator,
   PedigreeSlot,
-} from '../pedigreeCalculator';
+} from '@askkim/pedigree-host/domain/pedigreeCalculator';
 import { buildAnimalProfileDeepLink, renderQrSvg } from '../qrCode';
 import { defaultHtmlMetaTags, renderHtmlDocument } from '@engine/render/htmlDocument';
 

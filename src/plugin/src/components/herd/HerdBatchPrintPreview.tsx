@@ -12,7 +12,7 @@
  * already used. `onClose` is the screen's reset callback.
  */
 import { useMemo, useState } from 'react';
-import type { Animal, SpeciesProfile, WorkspaceSettings } from '../../domain/models';
+import type { Animal, SpeciesProfile, WorkspaceSettings } from '@askkim/pedigree-host/domain/models';
 import {
   type BatchPrintOptions,
   buildBatchPrintFileName,
@@ -21,9 +21,9 @@ import {
   getBatchPrintLayoutSpec,
 } from '../../domain/batchPrint';
 import { isAppRouteEnabled } from '@app/ModuleHider';
-import { PrintPreviewModal } from '../PrintPreviewModal';
-import { HerdModalSuspenseBoundary } from './HerdModalSuspenseBoundary';
-import { Tabs } from '../print-preview/BinderOptionsPanel';
+import { PrintPreviewModal } from '@askkim/pedigree-host/components/PrintPreviewModal';
+import { HerdModalSuspenseBoundary } from '@askkim/pedigree-host/components/herd/HerdModalSuspenseBoundary';
+import { Tabs } from '@askkim/pedigree-host/components/print-preview/BinderOptionsPanel';
 
 interface HerdBatchPrintPreviewProps {
   batchPrintSubjects: Animal[] | null;
